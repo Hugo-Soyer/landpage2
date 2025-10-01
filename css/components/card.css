@@ -1,0 +1,82 @@
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  flex: 1 1 45%; /* deux cartes côte à côte */
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 120px;
+  border-radius: 12px;
+}
+
+.card-info {
+  flex-grow: 1;
+  padding-left: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-info h3 {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.2rem;
+}
+
+.card-info p {
+  margin: 0;
+  font-family: 'Lora', serif;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.large-card {
+  flex: 1 1 100%; /* prend toute la largeur des deux cartes du dessus */
+}
+
+.btn-card {
+  flex: 1 1 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.btn-card .btn-blue {
+  padding: 10px 25px; /* plus petit bouton */
+  font-size: 1rem;
+}
+
+.btn-blue {
+  display: inline-block;
+  background-color: #1E90FF;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-family: 'Montserrat', sans-serif;
+  text-decoration: none;
+  text-align: center;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+.btn-blue:hover {
+  background-color: #0b65c2;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card, .large-card, .btn-card {
+    flex: 1 1 100%;
+  }
+}
